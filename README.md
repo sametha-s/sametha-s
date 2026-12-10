@@ -48,6 +48,8 @@ A curated collection of my projects, experiments, and learning journey ♡
 <p>
   <img src="https://img.shields.io/badge/Python_Streamlit-F5C6B0?style=for-the-badge&logo=streamlit&logoColor=white" alt="Python Streamlit"/>
   <img src="https://img.shields.io/badge/R_Shiny-CBC3E3?style=for-the-badge&logo=r&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Data%20Studio-CBC3E3?style=for-the-badge&logo=r&logoColor=white"/>
+
 </p>"
 
 **Data Analysis & Visualisation**
