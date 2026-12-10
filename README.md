@@ -46,9 +46,9 @@ A curated collection of my projects, experiments, and learning journey ♡
 
 **Dashboards**
 <p>
-  <img src="https://img.shields.io/badge/Python_Streamlit-F5C6B0?style=for-the-badge&logo=streamlit&logoColor=white" alt="Python Streamlit"/>
-  <img src="https://img.shields.io/badge/R_Shiny-CBC3E3?style=for-the-badge&logo=r&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Data%20Studio-FFDAC1?style=for-the-badge&logo=Google&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python_Streamlit-F5C6B0?style=for-the-badge&logo=streamlit&logoColor=49365C" alt="Python Streamlit"/>
+  <img src="https://img.shields.io/badge/R_Shiny-CBC3E3?style=for-the-badge&logo=r&logoColor=49365C"/>
+  <img src="https://img.shields.io/badge/Data%20Studio-FFDAC1?style=for-the-badge&logo=Google&logoColor=49365C"/>
 
 </p>"
 
